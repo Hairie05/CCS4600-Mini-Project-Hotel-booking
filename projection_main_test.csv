@@ -1,0 +1,7 @@
+series,method,MAE,MAPE_%,target_met
+Confirmed bookings,Same month last year (benchmark),106.5,3.28,Yes
+Confirmed bookings,SARIMA,196.09,6.02,Yes
+Confirmed bookings,Holt-Winters,585.28,17.8,No
+Occupied room-nights,Same month last year (benchmark),568.0,4.86,Yes
+Occupied room-nights,SARIMA,191.92,1.6,Yes
+Occupied room-nights,Holt-Winters,1771.15,14.8,No

@@ -1,0 +1,7 @@
+setting,Confirmed bookings (average MAPE %),Occupied room-nights (average MAPE %)
+"SARIMA(1,0,0)(0,1,0,12) - used",9.5,10.7
+"SARIMA(1,0,0)(0,1,0,12) with constant",28.1,26.4
+"SARIMA(0,1,0)(1,0,0,12)",10.2,20.1
+Holt-Winters additive - used,14.9,11.1
+Holt-Winters multiplicative,20.4,16.7
+"Holt-Winters multiplicative, damped trend",24.1,21.7

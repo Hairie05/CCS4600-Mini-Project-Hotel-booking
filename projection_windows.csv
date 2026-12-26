@@ -1,0 +1,7 @@
+series,method,Sep 2016 to Feb 2017,Oct 2016 to Mar 2017,Nov 2016 to Apr 2017,Dec 2016 to May 2017,Jan 2017 to Jun 2017,Feb 2017 to Jul 2017,Mar 2017 to Aug 2017,Average,Worst
+Confirmed bookings,Same month last year (benchmark),19.6,18.1,16.9,11.4,7.9,4.2,3.3,11.6,19.6
+Confirmed bookings,SARIMA,9.3,13.6,11.6,9.1,7.1,10.1,6.0,9.5,13.6
+Confirmed bookings,Holt-Winters,13.6,9.5,12.4,16.0,16.8,18.5,17.8,14.9,18.5
+Occupied room-nights,Same month last year (benchmark),23.1,23.8,22.4,17.3,13.6,7.7,4.9,16.1,23.8
+Occupied room-nights,SARIMA,16.3,21.7,17.3,8.5,8.2,1.1,1.6,10.7,21.7
+Occupied room-nights,Holt-Winters,13.9,5.8,7.4,9.4,10.7,15.9,14.8,11.1,15.9
