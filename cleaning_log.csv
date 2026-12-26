@@ -1,0 +1,10 @@
+step,rows_affected,reason
+Remove zero-guest bookings,180,A stay needs at least one guest
+Set impossible ADR to missing,2,"-6.38 and 5,400 are entry errors; keeping the rows keeps monthly counts correct"
+Map meal 'Undefined' to 'SC',1169,The data paper defines both as no meal package
+Replace company with has_company,112442,Too many gaps to use the ID itself
+Fill missing agent with 0,16280,Missing means no travel agent
+Drop 5 leaking columns,119210,Known or changed only after the outcome
+Leave country missing,478,Filled inside the CV folds to avoid leakage
+Leave children missing,4,Filled inside the CV folds to avoid leakage
+"Keep duplicates, add dup_group",34540,Could be real group bookings; grouping stops train/test leakage
