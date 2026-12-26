@@ -1,0 +1,13 @@
+# scikit-learn is fixed because other versions split the folds differently,
+# which slightly changes the scores.
+scikit-learn==1.6.1
+numpy
+pandas
+scipy
+matplotlib
+xgboost
+lightgbm
+optuna
+shap
+statsmodels
+jupyter
