@@ -1,0 +1,11 @@
+method,n_features,f1
+All features,157,0.8014
+Mutual information (filter),20,0.7454
+Mutual information (filter),40,0.7699
+Mutual information (filter),80,0.7917
+XGBoost importance (embedded),20,0.7187
+XGBoost importance (embedded),40,0.7752
+XGBoost importance (embedded),80,0.803
+PCA (extraction),20,0.7553
+PCA (extraction),40,0.7778
+PCA (extraction),80,0.7806

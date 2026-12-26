@@ -1,0 +1,6 @@
+check,train_rows,test_rows,test_f1,test_auc
+Same split as C1,95211,23999,0.8083,0.9372
+Without deposit_type,95211,23999,0.8147,0.9384
+Without country,95211,23999,0.7516,0.8843
+Without both,95211,23999,0.7534,0.8863
+"Train before Mar 2017, test Mar-Aug 2017",86431,32779,0.7074,0.8692

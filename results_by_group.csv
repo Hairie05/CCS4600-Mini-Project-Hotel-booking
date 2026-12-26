@@ -1,0 +1,11 @@
+group,value,bookings,cancel_rate,f1,precision,recall
+hotel,City Hotel,15944,0.412,0.819,0.803,0.836
+hotel,Resort Hotel,8055,0.271,0.776,0.757,0.796
+market_segment,Corporate,1027,0.147,0.536,0.727,0.424
+market_segment,Direct,2531,0.162,0.508,0.679,0.406
+market_segment,Groups,3982,0.591,0.96,0.958,0.963
+market_segment,Offline TA/TO,4976,0.326,0.869,0.874,0.864
+market_segment,Online TA,11273,0.37,0.738,0.69,0.794
+customer_type,Contract,826,0.343,0.94,0.937,0.943
+customer_type,Transient,17537,0.394,0.8,0.773,0.828
+customer_type,Transient-Party,5537,0.279,0.825,0.86,0.793

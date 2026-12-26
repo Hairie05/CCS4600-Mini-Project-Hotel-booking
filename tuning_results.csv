@@ -1,0 +1,5 @@
+experiment,f1_before,f1_after,best_settings
+XGBoost tuned by random search,0.7979,0.8014,"{'colsample_bytree': 0.984, 'learning_rate': 0.047, 'max_depth': 10.0, 'min_child_weight': 3.0, 'n_estimators': 563.0, 'reg_lambda': 2.333, 'subsample': 0.837}"
+XGBoost tuned by Optuna,0.7979,0.7987,"{'n_estimators': 404.0, 'learning_rate': 0.044, 'max_depth': 9.0, 'min_child_weight': 3.0, 'subsample': 0.756, 'colsample_bytree': 0.967, 'reg_lambda': 2.169}"
+Random Forest tuned by random search,0.7929,0.7961,"{'max_depth': 35.0, 'max_features': 0.173, 'min_samples_leaf': 2.0}"
+Random Forest tuned by Optuna,0.7929,0.8002,"{'max_depth': 40.0, 'min_samples_leaf': 1.0, 'max_features': 0.244}"

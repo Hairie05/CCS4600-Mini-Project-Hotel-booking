@@ -1,0 +1,7 @@
+model,f1_mean,train_time_s,predict_ms_per_1000,size_MB
+Logistic Regression,0.7133,8.7488,0.7471,0.002
+XGBoost,0.8014,18.902,19.892,4.8608
+Random Forest,0.8002,51.98,26.394,266.4572
+LightGBM,0.8053,5.4904,36.9095,6.8994
+Voting (all three),0.8082,76.3724,83.1956,278.2175
+Stacking (all three),0.8086,152.7449,83.1956,278.2175

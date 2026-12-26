@@ -1,0 +1,16 @@
+exp,area,change,f1_mean,f1_std,auc_mean,folds_improved,train_time_s,kept
+E0,Baseline,Dummy baseline,0.3663,0.0033,0.4966,,1.1243,Yes
+E1,Model,Logistic Regression,0.7133,0.0129,0.8859,5.0,8.0899,Yes
+E2,Model,"Random Forest, default settings",0.7929,0.0099,0.9291,5.0,30.0522,Yes
+E3,Model,"XGBoost, default settings",0.7979,0.0117,0.9309,5.0,14.0259,Yes
+E4,1 Tuning,XGBoost tuned by random search,0.8014,0.0117,0.9346,5.0,20.3104,Yes
+E5,1 Tuning,XGBoost tuned by Optuna,0.7987,0.0134,0.9332,1.0,13.7938,No
+E6,1 Tuning,Random Forest tuned by random search,0.7961,0.0116,0.9329,0.0,39.4566,No
+E7,1 Tuning,Random Forest tuned by Optuna,0.8002,0.0086,0.9327,3.0,50.336,No
+E8,2 Features,"Mutual information (filter), best of 20/40/80 = 80",0.7917,0.0155,0.9281,0.0,13.6293,No
+E9,2 Features,"XGBoost importance (embedded), best of 20/40/80 = 80",0.803,0.0107,0.9343,3.0,13.3993,No
+E10,2 Features,"PCA (extraction), best of 20/40/80 = 80",0.7806,0.0116,0.9215,0.0,88.3771,No
+E11,3 Combination,LightGBM (second boosting model),0.8053,0.0111,0.9352,5.0,7.2963,Yes
+E12,3 Combination,Voting: XGBoost + Random Forest + LightGBM,0.8082,0.0106,0.9372,5.0,77.9427,No
+E13,3 Combination,Stacking: same three models,0.8086,0.012,0.9361,5.0,169.1779,No
+E14,Cut-off,LightGBM: cut-off chosen on other folds,0.8083,0.0111,0.9352,5.0,7.2963,Yes

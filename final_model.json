@@ -1,0 +1,7 @@
+{
+ "model": "LightGBM",
+ "cut_off": 0.38,
+ "settings": {
+  "LightGBM": "see make_lgbm in B3"
+ }
+}

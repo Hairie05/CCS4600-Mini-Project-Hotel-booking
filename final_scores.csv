@@ -1,0 +1,6 @@
+metric,score,target,met
+CV F1,0.8083,0.8,Yes
+Test ROC-AUC,0.9372,0.88,Yes
+Test F1,0.8083,,
+Test precision,0.7917,,
+Test recall,0.8257,,
